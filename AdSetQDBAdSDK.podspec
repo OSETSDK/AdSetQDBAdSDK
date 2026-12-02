@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name         = "AdSetQDBAdSDK"
-  s.version      = "7.9.4.37"
+  s.version      = "8.1.0.1"
   s.summary      = "AdSet广告对接聚合类"
   s.description  = <<-DESC
                       AdSetQDBAdSDK 是一个专业的广告聚合SDK，提供高效的广告展示和收益优化功能。
@@ -87,6 +87,7 @@ Pod::Spec.new do |s|
   
   # 资源文件
   s.resources = "AdSetQDB_sdk.bundle"
+  s.resource_bundles = { 'AdSetQDBPrivacy' => ['AdSetQDB.framework/PrivacyInfo.xcprivacy'] }
     
   # Swift版本设置
   s.swift_version = '5.0'

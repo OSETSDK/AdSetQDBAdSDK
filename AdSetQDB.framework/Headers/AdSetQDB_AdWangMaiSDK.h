@@ -1,19 +1,20 @@
 //
-//  AdSetQDB_AdWangMaiSDK.h
-//  AdSetQDB_AdWangMaiSDK
+//  AdWangMaiSDK.h
+//  AdWangMaiSDK
 //
 //  Created by 周泽浩 on 2023/2/17.
 //
 
 #import <Foundation/Foundation.h>
 
-//! Project version number for AdSetQDB_AdWangMaiSDK.
-FOUNDATION_EXPORT double AdWangMaiSDKVersionNumber;
+//! Project version number for AdWangMaiSDK.
+FOUNDATION_EXPORT double AdSetQDBVersionNumber;
 
-//! Project version string for AdSetQDB_AdWangMaiSDK.
-FOUNDATION_EXPORT const unsigned char AdWangMaiSDKVersionString[];
+//! Project version string for AdWangMaiSDK.
+FOUNDATION_EXPORT const unsigned char AdSetQDBVersionString[];
 
-// In this header, you should import all the public headers of your framework using statements like #import <AdSetQDB_AdWangMaiSDK/PublicHeader.h>
+// In this header, you should import all the public headers of your framework using statements like #import <AdWangMaiSDK/PublicHeader.h>
+
 
 #import <AdSetQDB/AdSetQDB_XAdWangMaiSDk.h>
 #import <AdSetQDB/AdSetQDB_XAdSplashAd.h>
@@ -31,3 +32,7 @@ FOUNDATION_EXPORT const unsigned char AdWangMaiSDKVersionString[];
 #import <AdSetQDB/AdSetQDB_XAdNativeAd.h>
 #import <AdSetQDB/AdSetQDB_XAdNativeAdResponse.h>
 #import <AdSetQDB/AdSetQDB_XAdNativeDelegete.h>
+#import <AdSetQDB/AdSetQDB_XAdWMNativeAd.h>
+#import <AdSetQDB/AdSetQDB_XAdWMNativeAdData.h>
+#import <AdSetQDB/AdSetQDB_XAdWMNativeAdDelegate.h>
+#import <AdSetQDB/AdSetQDB_XAdEnumClass.h>

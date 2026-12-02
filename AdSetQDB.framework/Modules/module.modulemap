@@ -1,0 +1,5 @@
+framework module AdSetQDB {
+ umbrella header "AdSetQDB_AdWangMaiSDK.h"
+ export *
+ module * { export * }
+}
