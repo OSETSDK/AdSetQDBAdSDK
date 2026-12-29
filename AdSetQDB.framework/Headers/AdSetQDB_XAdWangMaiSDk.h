@@ -22,14 +22,11 @@ NS_ASSUME_NONNULL_BEGIN
 /// @warning  初始化SDK前调用，否则有可能不生效
 - (void)setUserLocation:(AdSetQDB_XAdLocation *)location;
 
-/// 是否允许SDK获取IDFA信息
-/// @param allowsUseIDFA 默认为YES, YES可以获取，NO禁止获取。
-/// @warning  初始化SDK前调用，否则有可能不生效
+/// 是否允许 SDK 主动采集 IDFA。
+/// @param allowsUseIDFA 默认为 YES。
 - (void)allowsUseIDFAStatus:(BOOL)allowsUseIDFA;
 
-/// 可传入idfa信息,sdk使用您传入的idfa信息。
-/// @param idfa idfa设备信息,传入原始值。
-/// @warning  初始化SDK前调用，否则有可能不生效
+/// 传入 IDFA 原始值，SDK 无可用采集值时使用。
 - (void)setDeviceIDFA:(NSString *)idfa;
 
 /// 可传入设备号

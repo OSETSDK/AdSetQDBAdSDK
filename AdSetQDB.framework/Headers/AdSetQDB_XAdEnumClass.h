@@ -70,8 +70,8 @@ typedef NS_ENUM(NSInteger, AdSetQDB_XAdClickOrigin) {
 typedef NS_ENUM(NSInteger, AdSetQDB_XAdTaskPriority) {
     XAdTaskPriorityLow = 0,      // 低优先级：数据上报等
     XAdTaskPriorityNormal = 1,   // 普通优先级：一般异步任务等
-    XAdTaskPriorityHigh = 2,     // 高优先级：配置获取等
-    XAdTaskPriorityCritical = 3  // 关键优先级：SDK初始化等
+    XAdTaskPriorityHigh = 2,     // 高优先级：配置获取  初始化等
+    XAdTaskPriorityCritical = 3  // 关键优先级：广告请求，价格等
 };
 
 /// 任务类型
@@ -89,7 +89,7 @@ typedef NS_ENUM(NSInteger, AdSetQDB_XAdNetworkStatus) {
     XAdNetworkStatusReachableViaWWAN
 };
 
-/// 通用互动宏的取值策略；渠道私有宏在三种模式下均保留真实值
+/// 通用互动宏的取值策略；旺脉私有宏在三种模式下均保留真实值
 typedef NS_ENUM(NSInteger, AdSetQDB_XAdInteractionConfigType) {
     XAdInteractionConfigTypeNormal = 0,   // 通用宏使用真实值
     XAdInteractionConfigTypeCompliance,   // 通用宏使用合规值

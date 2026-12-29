@@ -68,6 +68,10 @@ NS_ASSUME_NONNULL_BEGIN
 /// @param window 应用的window窗口 [必传]
 - (void)showAdInWindow:(UIWindow *)window;
 
+/// 展示广告，
+/// @param controller 当前需要展示开屏的controller，用户有在详情页等场景调用屏时只能使用此方法
+- (void)showAdInRootViewController:(UIViewController *)controller;
+
 /**
  返回广告的eCPM，单位：分
  
